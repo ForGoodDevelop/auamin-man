@@ -4,8 +4,8 @@
 - [x] Public repository established
 - [x] English and Traditional Chinese product introduction
 - [x] Brand story, architecture, historical evidence and known limitations
-- [ ] Six designated public brand assets transferred and checked
-- [ ] Sanitized actual UI screenshots or synthetic demonstrations
+- [x] Six designated public brand assets transferred and checked against the original Drive downloads (byte-for-byte / SHA-256)
+- [ ] Sanitized actual UI screenshots or synthetic demonstrations (brand artwork does not satisfy this item)
 
 ## Source and binary publication gates
 - [ ] Independent public source, configuration, paths, process and port isolation

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — Public Edition v1.5.0 portfolio branding
+- Six original public brand PNGs and a SHA-256 asset manifest.
+- Bilingual portfolio artwork, language navigation, and a four-state mascot gallery.
+- Public software UI evidence, installable artifacts and native acceptance remain pending.
+
 ## 2026-12-13 — Public Edition v1.5.0 portfolio documentation preview
 - Public repository initialized.
 - Bilingual product overview, brand narrative, architecture, evidence summary, onboarding roadmap, known issues and release checklist prepared.

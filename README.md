@@ -1,12 +1,14 @@
 # AuAmin Man｜包准阿明
 
+<p align="center"><img src="assets/branding/01_auamin_public_logo.png" alt="AuAmin Man public edition logo" width="176"></p>
+
 **萬事應允，一手包辦。核准疲勞終結者。**
 
 **Public Edition v1.5.0 — Portfolio Preview Release**
 
 [繁體中文](README.zh-TW.md) · [Architecture](ARCHITECTURE.md) · [Test evidence](TEST_REPORT.md) · [Roadmap](KNOWN_ISSUES.md)
 
-> **Portfolio preview — documentation stage (2026-12-13).** The public product is derived from an existing v1.4.0 engineering baseline. The sanitized v1.5.0 source, Windows installer and release tag are not yet published or verified. This repository presents the product, architecture, and historical engineering evidence, not a downloadable build.
+> **Portfolio preview (2026-12-13).** The public product is derived from an existing v1.4.0 engineering baseline. The sanitized v1.5.0 source, Windows installer and release tag are not yet published or verified. This repository presents the product, architecture, and historical engineering evidence, not a downloadable build.
 
 ## Make humans human again.
 
@@ -26,6 +28,24 @@ Born in Taiwan. Inspired by Austronesian roots. Built for the Agent Era.
 | AI-assisted setup | Planned standalone Setup Assistant and dashboard Prompt Studio using deterministic templates |
 
 **Zero-LLM** describes the runtime design: AuAmin Man's core uses deterministic Go logic rather than calling an external language model. AI-assisted software development and optional prompts copied into a separate AI tool are distinct from runtime inference.
+
+<p align="center"><img src="assets/branding/02_hero_key_visual.png" alt="AuAmin Man key visual" width="880"></p>
+
+## Four faces of AuAmin Man
+
+This brand artwork illustrates the intended state vocabulary. It is not a set of software screenshots.
+
+| Normal | Alert |
+| :---: | :---: |
+| <img src="assets/branding/03_mascot_normal.png" alt="Normal" width="146"> | <img src="assets/branding/04_mascot_alert.png" alt="Alert" width="146"> |
+| Healthy operation and recovery | Attention or review needed |
+
+| Standby | Sleep |
+| :---: | :---: |
+| <img src="assets/branding/05_mascot_idle.png" alt="Standby" width="146"> | <img src="assets/branding/06_mascot_sleeping.png" alt="Sleep" width="146"> |
+| Ready, waiting for work | Paused or not yet active |
+
+[Brand asset manifest](BRAND_ASSET_MANIFEST.md)
 
 ## Engineering evidence
 

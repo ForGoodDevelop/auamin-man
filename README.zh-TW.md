@@ -1,12 +1,14 @@
 # AuAmin Man｜包准阿明
 
+<p align="center"><img src="assets/branding/01_auamin_public_logo.png" alt="包准阿明公開版標誌" width="176"></p>
+
 **萬事應允，一手包辦。核准疲勞終結者。**
 
 **Public Edition v1.5.0｜Portfolio Preview Release（作品集預覽發行版）**
 
 [English](README.md) · [架構](ARCHITECTURE.md) · [測試證據](TEST_REPORT.md) · [已知限制](KNOWN_ISSUES.md)
 
-> **2026-12-13｜作品集文件展示階段。** 本專案源自已有多版本研發及實際使用經驗的 v1.4.0。公開版原始碼、Windows 安裝包、正式 Release 與版本標籤尚未發布或驗收。此頁展示產品、技術架構及歷史研發證據，不代表可下載的正式軟體已完成。
+> **2026-12-13｜作品集預覽階段。** 本專案源自已有多版本研發及實際使用經驗的 v1.4.0。公開版原始碼、Windows 安裝包、正式 Release 與版本標籤尚未發布或驗收。此頁展示產品、技術架構及歷史研發證據，不代表可下載的正式軟體已完成。
 
 ## 讓人類重新做人類：Make Humans Human Again.
 
@@ -22,6 +24,24 @@
 | AI 輔助設定 | 規劃中的外部 Setup Assistant、內建 Prompt Studio，以確定性模板生成提示詞 |
 
 Zero-LLM 指核心執行階段採確定性 Go 邏輯，不呼叫外部語言模型；這與開發過程運用 AI 協作，以及使用者自行將提示詞交給其他 AI 工具不同。
+
+<p align="center"><img src="assets/branding/02_hero_key_visual.png" alt="包准阿明品牌主視覺" width="880"></p>
+
+## 阿明的四種狀態
+
+以下為公開版品牌插圖，呈現預定的狀態語彙，並非軟體實機畫面。
+
+| 正常 | 警示 |
+| :---: | :---: |
+| <img src="assets/branding/03_mascot_normal.png" alt="正常" width="146"> | <img src="assets/branding/04_mascot_alert.png" alt="警示" width="146"> |
+| 服務運作正常或已恢復 | 有狀況需要查看或處理 |
+
+| 待機 | 休眠 |
+| :---: | :---: |
+| <img src="assets/branding/05_mascot_idle.png" alt="待機" width="146"> | <img src="assets/branding/06_mascot_sleeping.png" alt="休眠" width="146"> |
+| 就緒，正等待工作 | 服務暫停或尚未啟動 |
+
+[品牌美術清冊](BRAND_ASSET_MANIFEST.md)
 
 ## 研發證據
 
